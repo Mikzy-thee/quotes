@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Inspiration</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: "Georgia", serif;
+    background:#f5f5f5;
+    color:#222;
+}
+
+header{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+header p{
+    opacity:0.8;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.quote{
+    background:white;
+    padding:30px;
+    margin:25px 0;
+    border-left:6px solid #111;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.quote p{
+    font-size:22px;
+    line-height:1.6;
+}
+
+.author{
+    margin-top:10px;
+    font-size:16px;
+    color:#666;
+}
+
+button{
+    background:#111;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+button:hover{
+    background:#333;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+    color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Daily Inspiration</h1>
+<p>Words to uplift your mind and strengthen your spirit</p>
+</header>
+
+<div class="container">
+
+<div class="quote">
+<p id="quoteText">Believe you can and you're halfway there.</p>
+<div class="author" id="quoteAuthor">— Theodore Roosevelt</div>
+</div>
+
+<center>
+<button onclick="newQuote()">New Quote</button>
+</center>
+
+</div>
+
+<footer>
+© 2026 Daily Inspiration
+</footer>
+
+<script>
+
+const quotes = [
+{
+text:"Your future is created by what you do today, not tomorrow.",
+author:"Robert Kiyosaki"
+},
+{
+text:"Difficult roads often lead to beautiful destinations.",
+author:"Unknown"
+},
+{
+text:"Success is not final, failure is not fatal: it is the courage to continue that counts.",
+author:"Winston Churchill"
+},
+{
+text:"Dream big. Start small. Act now.",
+author:"Robin Sharma"
+},
+{
+text:"Discipline is choosing between what you want now and what you want most.",
+author:"Abraham Lincoln"
+}
+]
+
+function newQuote(){
+
+const random = Math.floor(Math.random()*quotes.length)
+
+document.getElementById("quoteText").innerText = quotes[random].text
+document.getElementById("quoteAuthor").innerText = "— " + quotes[random].author
+
+}
+
+</script>
+
+</body>
+</html>
